@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#073f32">
     <meta name="description"
-        content="Set up a small recurring Direct Debit to help meet eligible bank-switch requirements. Simple monthly options from £1.">
+        content="Set up a small recurring Direct Debit to help meet eligible bank-switch requirements. Simple monthly options from 30p.">
     <title>Setup Direct Debits | Small Payments. Big Bank Rewards.</title>
     <style>
         :root {
@@ -379,7 +379,7 @@
 
         .price-grid {
             display: grid;
-            grid-template-columns: repeat(2, minmax(0, 300px));
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
             justify-content: center;
             gap: 20px
         }
@@ -729,7 +729,7 @@
                     <p>Choose the monthly amount that suits you. No complicated setup.</p>
                     <div class="price-panel">
                         <small>Plans from</small>
-                        <div class="price">£1<span> / month</span></div>
+                        <div class="price">30p<span> / month</span></div>
                         <a class="btn" href="#plans">View monthly plans <span aria-hidden="true">→</span></a>
                         <div class="price-note">Review the plan details before subscribing.</div>
                     </div>
@@ -771,25 +771,27 @@
             <div class="container">
                 <div class="section-heading">
                     <div class="eyebrow">Choose your monthly option</div>
-                    <h2 class="section-title">Get started from £1 a month</h2>
+                    <h2 class="section-title">Get started from 30p a month</h2>
                     <p>Pick the option you want and continue to secure checkout.</p>
                 </div>
                 <div class="price-grid">
                     <article class="plan">
-                        <div class="plan-label">Basic</div>
-                        <div class="price">£1</div>
+                        <div class="price">£0.30</div>
                         <p>per month</p>
-                        <a class="btn btn-green" href="https://buy.stripe.com/6oUdRb6VOcHP4vK9Ref3a00" target="_blank"
-                            rel="noopener noreferrer">Choose £1 plan →</a>
-                        <div class="plan-foot">Recurring monthly payment</div>
+                        <a class="btn btn-green" href="https://buy.stripe.com/dRmdRbgwo23b6DSd3qf3a04" target="_blank"
+                            rel="noopener noreferrer">Continue →</a>
                     </article>
                     <article class="plan featured">
-                        <div class="plan-label">Alternative option</div>
-                        <div class="price">£5</div>
+                        <div class="price">£1</div>
                         <p>per month</p>
-                        <a class="btn" href="https://buy.stripe.com/dRm7sNeogePX0fu6F2f3a02" target="_blank"
-                            rel="noopener noreferrer">Choose £5 plan →</a>
-                        <div class="plan-foot">Recurring monthly payment</div>
+                        <a class="btn" href="https://buy.stripe.com/6oUdRb6VOcHP4vK9Ref3a00" target="_blank"
+                            rel="noopener noreferrer">Continue →</a>
+                    </article>
+                    <article class="plan">
+                        <div class="price">£0.50</div>
+                        <p>per month</p>
+                        <a class="btn btn-green" href="https://buy.stripe.com/cNi28t1BuazH2nC9Ref3a05" target="_blank"
+                            rel="noopener noreferrer">Continue →</a>
                     </article>
                 </div>
                 <p class="notice">Direct Debit setup can take around 5 working days. Timing may vary. To cancel, contact
